@@ -1,0 +1,16 @@
+path: /content/tomato-4
+train: train/images
+val: valid/images
+test: test/images
+nc: 10
+names:
+- bacterial_spot
+- early_blight
+- healthy
+- late_blight
+- leaf_mold
+- mosaic_virus
+- septoria_spot
+- spotted_spider_mites
+- target_spot
+- yellow_leaf_curl
